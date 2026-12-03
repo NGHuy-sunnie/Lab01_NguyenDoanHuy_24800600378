@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "Bai_lam_quen": {
+      "commandName": "Project"
+    },
+    "WSL": {
+      "commandName": "WSL2",
+      "distributionName": ""
+    }
+  }
+}

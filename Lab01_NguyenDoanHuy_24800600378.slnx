@@ -1,4 +1,6 @@
 <Solution>
   <Project Path="Bai_01/Bai_01.csproj" />
+  <Project Path="Bai_02/Bai_02.csproj" />
+  <Project Path="Bai_03/Bai_03.csproj" />
   <Project Path="Bai_lam_quen/Bai_lam_quen.csproj" />
 </Solution>
